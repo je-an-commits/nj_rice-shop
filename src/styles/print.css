@@ -1,0 +1,59 @@
+@page {
+  size: 80mm auto;
+  margin: 0;
+}
+
+@media print {
+  body * {
+    visibility: hidden;
+  }
+  body .receipt-print,
+  body .receipt-print * {
+    visibility: visible;
+  }
+  body .receipt-print {
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 72mm;
+    margin: 0 auto;
+    padding: 5mm 0;
+    font-family: "Courier New", "Lucida Console", monospace;
+    font-size: 10px;
+    text-align: center;
+  }
+  .receipt-print h3 {
+    font-size: 14px;
+    margin: 0 0 4px;
+    text-transform: uppercase;
+  }
+  .receipt-print p {
+    margin: 2px 0;
+    font-size: 10px;
+  }
+  .receipt-print table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 6px 0;
+    font-size: 10px;
+  }
+  .receipt-print td {
+    padding: 2px 0;
+  }
+  .receipt-print .right {
+    text-align: right;
+  }
+  .receipt-print .receipt-total {
+    border-top: 2px dashed #000;
+    padding-top: 4px;
+    font-size: 12px;
+  }
+  .receipt-print .receipt-hr {
+    border: none;
+    border-top: 1px dashed #000;
+    margin: 6px 0;
+  }
+  .no-print {
+    display: none !important;
+  }
+}
